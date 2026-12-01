@@ -87,7 +87,7 @@
         <a class="related-card" href="{{ .Permalink }}">
           {{- $cover := .Params.cover.image | default .Params.image -}}
           {{- if $cover }}
-          <span class="related-cover" style="background-image:url('{{ $cover | absURL }}');"></span>
+          <span class="related-cover" style="background-image:url('{{ (partialCached "custom/versioned-url.html" $cover $cover) | absURL }}');"></span>
           {{- else }}
           <span class="related-cover related-cover--empty"></span>
           {{- end }}

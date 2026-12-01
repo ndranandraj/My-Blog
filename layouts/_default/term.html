@@ -33,7 +33,7 @@
     <a class="blog-card" href="{{ .Permalink }}">
       {{- $cover := .Params.cover.image | default .Params.image -}}
       {{- if $cover }}
-      <div class="blog-card-cover" style="background-image:url('{{ $cover | absURL }}');"></div>
+      <div class="blog-card-cover" style="background-image:url('{{ (partialCached "custom/versioned-url.html" $cover $cover) | absURL }}');"></div>
       {{- else }}
       <div class="blog-card-cover blog-card-cover--empty"><span>COVER</span></div>
       {{- end }}

@@ -25,12 +25,18 @@
   {{- errorf "chart shortcode: missing src (in %s)" .Page.File.Path -}}
 {{- end -}}
 
+{{- /* Versioned URLs: a regenerated chart gets a new URL, so cached copies never linger. */ -}}
+{{- $light := printf "/images/charts/%s-light.%s" $src $ext -}}
+{{- $dark := printf "/images/charts/%s-dark.%s" $src $ext -}}
+{{- $light = partialCached "custom/versioned-url.html" $light $light -}}
+{{- $dark = partialCached "custom/versioned-url.html" $dark $dark -}}
+
 <figure class="chart-figure{{ if $wide }} chart-figure--wide{{ end }}">
   <img class="chart-img chart-img--light"
-       src="/images/charts/{{ $src }}-light.{{ $ext }}"
+       src="{{ $light }}"
        alt="{{ $alt }}" loading="lazy" decoding="async">
   <img class="chart-img chart-img--dark"
-       src="/images/charts/{{ $src }}-dark.{{ $ext }}"
+       src="{{ $dark }}"
        alt="" aria-hidden="true" loading="lazy" decoding="async">
   {{- with $caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end -}}
 </figure>

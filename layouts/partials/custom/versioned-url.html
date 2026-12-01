@@ -1,0 +1,23 @@
+{{- /*
+  Cache-busting URL for a file under static/.
+
+  Images are served with a 4-hour browser cache, so replacing a file in place
+  (same name, new content) leaves returning readers looking at the old image.
+  This appends a short fingerprint of the file's contents, so the URL changes
+  whenever the file does and never otherwise.
+
+  Input:  a site path such as "/images/foo.png".
+  Output: "/images/foo.png?v=<10 hex chars>", or the input unchanged when it is
+          not a local static file (external URL, missing file).
+
+  Call it cached, keyed by the path, so each file is read once per build:
+    {{ partialCached "custom/versioned-url.html" $path $path }}
+*/ -}}
+{{- $url := . -}}
+{{- if and (hasPrefix $url "/") (not (strings.Contains $url "?")) -}}
+  {{- $file := printf "static%s" $url -}}
+  {{- if fileExists $file -}}
+    {{- $url = printf "%s?v=%s" $url (substr (os.ReadFile $file | md5) 0 10) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

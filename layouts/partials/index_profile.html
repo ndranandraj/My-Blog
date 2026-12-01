@@ -98,7 +98,7 @@
   <a class="latest-lead" href="{{ .Permalink }}">
     {{- $cover := .Params.cover.image | default .Params.image -}}
     {{- if $cover }}
-    <div class="latest-lead-cover" style="background-image:url('{{ $cover | absURL }}');"><span class="latest-feat">{{ $leadLabel | safeHTML }}</span></div>
+    <div class="latest-lead-cover" style="background-image:url('{{ (partialCached "custom/versioned-url.html" $cover $cover) | absURL }}');"><span class="latest-feat">{{ $leadLabel | safeHTML }}</span></div>
     {{- else }}
     <div class="latest-lead-cover latest-lead-cover--empty"><span class="latest-feat">{{ $leadLabel | safeHTML }}</span><span class="latest-lead-ph">COVER IMAGE</span></div>
     {{- end }}

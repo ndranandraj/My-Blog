@@ -36,7 +36,7 @@
     {{- end }}
 
     {{- /* Link target: processed original if we have an asset, else the static URL. */}}
-    {{- $imgdl := $cov | absURL }}
+    {{- $imgdl := (partialCached "custom/versioned-url.html" $cov $cov) | absURL }}
     {{- if $asset }}{{ $imgdl = $asset.RelPermalink }}{{ end }}
 
     {{- if $addLink }}
