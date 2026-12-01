@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Anand's Blog">
 <meta property="og:url" content="https://ndranandraj.com/delimitation/">
 <meta property="og:title" content="How India divides Lok Sabha seats: an apportionment calculator">
-<meta property="og:description" content="Pick a census, a House size and a rounding rule. Switch the six-million floor and the carve-out on and off. Watch every state's seats move, computed in your browser from published census counts.">
+<meta property="og:description" content="Pick a census, a House size and a rounding rule. Switch the 60-lakh floor and the carve-out on and off. Watch every state's seats move, computed in your browser from published census counts.">
 <meta property="og:image" content="https://ndranandraj.com/images/delimitation-tool-cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -42,12 +42,12 @@
       "browserRequirements": "Requires JavaScript",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
-      "description": "Recomputes the allocation of Lok Sabha seats among Indian states for the 1961, 1971 and 2011 censuses, at any House size, under seven apportionment methods, with the six-million floor and the union-territory carve-out switchable.",
+      "description": "Recomputes the allocation of Lok Sabha seats among Indian states for the 1961, 1971 and 2011 censuses, at any House size, under seven apportionment methods, with the 60-lakh floor and the union-territory carve-out switchable.",
       "featureList": [
         "1961, 1971 and 2011 census populations",
         "House sizes from 100 to 1100",
         "India's documented 1963 rule plus six classical methods",
-        "Six-million floor and carve-out toggles",
+        "60-lakh floor and carve-out toggles",
         "Alabama paradox detection across House sizes"
       ],
       "author": { "@type": "Person", "name": "Anand Raj", "url": "https://ndranandraj.com/page/about/" },
@@ -221,8 +221,8 @@ footer{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);
         </select>
       </div>
       <div class="ctrl">
-        <label for="floor">Six-million floor</label>
-        <div class="seg" id="floor" role="group" aria-label="Six-million floor">
+        <label for="floor">60-lakh floor</label>
+        <div class="seg" id="floor" role="group" aria-label="60-lakh floor">
           <button type="button" data-v="on" aria-pressed="true">Applied</button>
           <button type="button" data-v="off" aria-pressed="false">Ignored</button>
         </div>
@@ -290,7 +290,7 @@ footer{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);
     has undivided Andhra Pradesh and pre-2019 Jammu &amp; Kashmir, so it is not today's
     map. The 1976 Order's own total is 542, not 543; the extra seat is Goa, which became
     a separate state and union territory in 1987.</p>
-    <p><strong>The six-million floor</strong> is the proviso to article 81(2), inserted in
+    <p><strong>The 60-lakh floor</strong> is the proviso to article 81(2), inserted in
     1973 and tied by article 81(3) to the <em>1971</em> census. Applying it to any other
     census is a modelling choice, and this tool flags it when you do.</p>
     <p><strong>Where this comes from.</strong>
@@ -608,7 +608,7 @@ function renderNote(r) {
         'rule.</div>');
     }
     if (state.floor === "on" && state.census !== "1971") {
-      bits.push('<div class="warnbox">The six-million floor is tied by article 81(3) ' +
+      bits.push('<div class="warnbox">The 60-lakh floor is tied by article 81(3) ' +
         'to the <strong>1971</strong> census. Applying it to the ' +
         esc(census().label) + ' census is a modelling choice, not what the ' +
         'Constitution provides for.</div>');

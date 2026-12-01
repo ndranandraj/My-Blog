@@ -33,7 +33,7 @@ It also has one consequence I have not found anyone looking for in Indian number
 <a class="tool-cta" href="/delimitation/">
   <span class="tool-cta__eyebrow">Interactive</span>
   <span class="tool-cta__title">Run the arithmetic yourself</span>
-  <span class="tool-cta__body">Pick a census, a House size and a rounding method, switch the six-million floor and the carve-out on and off, and watch every state's seats move. Computed in your browser from published census counts.</span>
+  <span class="tool-cta__body">Pick a census, a House size and a rounding method, switch the 60-lakh floor and the carve-out on and off, and watch every state's seats move. Computed in your browser from published census counts.</span>
 </a>
 
 ## Whole seats, fractional people
@@ -60,18 +60,18 @@ All three sound like minimum requirements. Hold on to that thought.
 
 Take the 1971 exercise, which produced the seat allocation still in force today.
 
-Fifteen states were in the proportional pool. Their combined population was 529,042,059 and they were allotted 507 seats between them, which is **1,043,475.46 people per seat**. Divide each state by that number, round each result to the nearest whole number, and add them up. Every figure in this section is reproducible in the [seat calculator](/delimitation/), which runs the same arithmetic in your browser.
+Fifteen states were in the proportional pool. Their combined population was 52,90,42,059 (about 52.9 crore) and they were allotted 507 seats between them, which is **10,43,475.46 people per seat**. Divide each state by that number, round each result to the nearest whole number, and add them up. Every figure in this section is reproducible in the [seat calculator](/delimitation/), which runs the same arithmetic in your browser.
 
 You get exactly 507. No adjustment needed. And the fifteen numbers match the Delimitation Commission's published table, state for state.
 
 {{< kpi-row >}}
 {{< kpi value="507" label="seats, 15 states" tone="primary" sub="the proportional pool in the 1976 Order" >}}
-{{< kpi value="1,043,475" label="people per seat" tone="accent" sub="the divisor, to the nearest whole person" >}}
+{{< kpi value="10,43,475" label="people per seat" tone="accent" sub="the divisor, to the nearest whole person" >}}
 {{< kpi value="15 / 15" label="states reproduced" tone="good" sub="plain rounding matches the official table exactly" >}}
 {{< kpi value="14 / 14" label="and in 1961 too" tone="good" sub="the same rule reproduces the earlier exercise" >}}
 {{< /kpi-row >}}
 
-The 1961 exercise is the more instructive one, because there the rounding did not come out clean. Fourteen states, 427,732,685 people, 490 seats, which is 872,924 per seat. Round each state to the nearest whole number and the total is **489**. One short.
+The 1961 exercise is the more instructive one, because there the rounding did not come out clean. Fourteen states, 42,77,32,685 people, 490 seats, which is 8,72,924 per seat. Round each state to the nearest whole number and the total is **489**. One short.
 
 That is why the Order states its tie-break: Uttar Pradesh's exact share was 84.48, the largest fraction below one half anywhere in the table, so Uttar Pradesh got the spare seat.
 
@@ -87,11 +87,11 @@ The 1976 Delimitation Order's own total is **542 seats, not 543**. The differenc
 
 ## Who is in the pool, and who is not
 
-The fifteen states were not the whole country. States with fewer than six million people sit outside the proportional arithmetic entirely.
+The fifteen states were not the whole country. States with fewer than 60 lakh people (the Constitution's words are "six millions") sit outside the proportional arithmetic entirely.
 
 That is the proviso to article 81(2) of the Constitution, inserted by the Thirty-first Amendment in 1973. Its **text** does something quite specific: it disapplies the proportionality requirement to those states. It does not say they cannot lose seats. The standard gloss, including the one PRS uses, describes it as protecting small states from reduction, and that is the **purpose** the government stated in the Bill's own Statement of Objects and Reasons. So the common description has the purpose right and the **mechanism** loose. Both halves are worth knowing, because they come apart in exactly the scenarios people are now arguing about.
 
-On 1971 figures, exactly fifteen states exceeded six million, and they are exactly the fifteen that got the 507 seats. That looks like a coincidence and is not one: the Statement of Objects and Reasons uses the phrase "fifteen major States" itself and names the six smaller ones. Parliament drew a line around a list it had already written. A drafting artefact, not a discovery.
+On 1971 figures, exactly fifteen states exceeded 60 lakh, and they are exactly the fifteen that got the 507 seats. That looks like a coincidence and is not one: the Statement of Objects and Reasons uses the phrase "fifteen major States" itself and names the six smaller ones. Parliament drew a line around a list it had already written. A drafting artefact, not a discovery.
 
 The same Amendment raised the states' seat ceiling from 500 to 525, and says why: to "ensure that there is no reduction in the existing representation" of any state. The 1963 Commission had done the same a decade earlier, growing the House from 481 to 490 to soften losses to Uttar Pradesh, Andhra Pradesh and Madras.
 
@@ -183,7 +183,7 @@ Now the one most people expect to find.
 
 Run 1971 against 2011 on comparable territory, at every House size from 15 to 1100, under the rule as **documented**, and the population paradox **does not** appear. Not at any House size in that range, and not at today's **543** under either reading of the data.
 
-**That result belongs to the carve-out as much as to the rule, and the distinction matters.** The states being apportioned are all large, and none of them ever sits near a rounding boundary in a way that flips. Widen the pool to all twenty-one states of the 1971 map with no six-million floor, and documented cases do appear, every one of them turning on a unit holding one seat or none. So the supported claim is the narrow one: **with the carve-out holding the small units out of the pool, no case appears.** Not that the rule cannot produce one.
+**That result belongs to the carve-out as much as to the rule, and the distinction matters.** The states being apportioned are all large, and none of them ever sits near a rounding boundary in a way that flips. Widen the pool to all twenty-one states of the 1971 map with no 60-lakh floor, and documented cases do appear, every one of them turning on a unit holding one seat or none. So the supported claim is the narrow one: **with the carve-out holding the small units out of the pool, no case appears.** Not that the rule cannot produce one.
 
 That deserves a blunt statement, because it is the misreading this entire subject invites:
 
@@ -252,7 +252,7 @@ That is a different comparison from the paradox above, and the two are easy to c
 
 One number, because it is the human end of the arithmetic.
 
-In the 1971 exercise, Tamil Nadu's exact share was **39.4826**. The rounding boundary was 39.5. Tamil Nadu was **18,113 people below** the line, in a state of forty-one million. A large housing colony's worth of people, and the state rounded down to 39 instead of up to 40.
+In the 1971 exercise, Tamil Nadu's exact share was **39.4826**. The rounding boundary was 39.5. Tamil Nadu was **18,113 people below** the line, in a state of 4.1 crore. A large housing colony's worth of people, and the state rounded down to 39 instead of up to 40.
 
 Two things about that number, and I am spelling them out because I got this sentence wrong three separate times before a reviewer caught it.
 

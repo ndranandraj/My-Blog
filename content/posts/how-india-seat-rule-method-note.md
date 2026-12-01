@@ -1,7 +1,7 @@
 ---
 title: "How I worked out India's seat rule: sources, code and corrections"
 date: 2026-08-09T09:00:00
-lastmod: 2026-08-09T09:00:00
+lastmod: 2026-11-30T21:00:00
 description: "The method note behind the delimitation piece. Every source with a full citation, every model choice, what each test does and does not establish, and a log of the claims that were retracted along the way."
 summary: "Companion to the main piece. Formal citations for every document, the three carve-out models and how much they matter, what the code proves and what it only suggests, and an honest list of the numbers this project got wrong before it got them right."
 keywords: ["delimitation methodology", "apportionment method India sources", "1963 Delimitation Commission Order", "Lok Sabha seat calculation method", "reproducible data journalism"]
@@ -40,7 +40,7 @@ Each is a document that was opened and read. Nothing here is from a search summa
 
 **The Constitution.**
 
-4. **The Constitution (Thirty-first Amendment) Act, 1973**, and the Statement of Objects and Reasons appended to the Bill, signed H. R. Gokhale, Minister of Law, 18 April 1973. Source of the six-million proviso to article 81(2), and of the government's own phrase "fifteen major States".
+4. **The Constitution (Thirty-first Amendment) Act, 1973**, and the Statement of Objects and Reasons appended to the Bill, signed H. R. Gokhale, Minister of Law, 18 April 1973. Source of the "six millions" (60 lakh) proviso to article 81(2), and of the government's own phrase "fifteen major States".
 
 **The censuses.**
 
@@ -71,7 +71,7 @@ Every population and seat figure lives in a Python file that asserts its own tot
 
 **Every figure is corroborated by two independent official tables.** The 2011 A-2 table restates the 1971 figures and agrees on 27 of 29 units; the exceptions are a 377-person adjustment between Uttar Pradesh and Haryana that cancels exactly, and Sikkim, which acceded in 1975.
 
-**Three different 2011 national totals exist** and the choice matters for the cube root but for nothing else. The provisional figure of 1,210,193,422 is superseded and should never be used. The Primary Census Abstract gives 1,210,569,573. Table A-2, used here, gives 1,210,854,977. The gap between the last two is 285,404 and it is entirely Manipur: the 2011 results for three sub-divisions of Senapati district were cancelled, so no Primary Census Abstract exists for them while A-2 carries an estimate.
+**Three different 2011 national totals exist** and the choice matters for the cube root but for nothing else. The provisional figure of 1,21,01,93,422 is superseded and should never be used. The Primary Census Abstract gives 1,21,05,69,573. Table A-2, used here, gives 1,21,08,54,977. The gap between the last two is 2,85,404 and it is entirely Manipur: the 2011 results for three sub-divisions of Senapati district were cancelled, so no Primary Census Abstract exists for them while A-2 carries an estimate.
 
 ## Method
 
@@ -87,11 +87,11 @@ Seven methods are implemented from scratch, with no library that hides the round
 
 ## The models, and how much they matter
 
-The proviso to article 81(2) says that proportionality does not apply to states under six millions. **It does not say what those states should get instead.** Nor does anything fix the number of seats for the union territories. So any present-day calculation needs a model, and this project uses three.
+The proviso to article 81(2) says that proportionality does not apply to states under six millions (60 lakh). **It does not say what those states should get instead.** Nor does anything fix the number of seats for the union territories. So any present-day calculation needs a model, and this project uses three.
 
 | Model | What it does | Status |
 |:--|:--|:--|
-| **Carve-out** | Holds the 15 sub-six-million states and union territories at their current seats; apportions the rest among the 20 states above the line | The default. Every headline figure |
+| **Carve-out** | Holds the 15 states and union territories below 60 lakh at their current seats; apportions the rest among the 20 states above the line | The default. Every headline figure |
 | **One-seat floor** | All 35 units in the pool, with a guaranteed minimum of one seat each | Reported alongside |
 | **No carve-out** | All 35 units apportioned together, no floor | **A stress test, not a proposal.** It gives seven units zero seats |
 
@@ -101,7 +101,7 @@ You can switch between all three in the [seat calculator](/delimitation/) and wa
 
 **And a note on the fairness metrics, because the first draft of the main piece got this wrong.** The freeze is eight to twelve times worse than a recomputed allocation on the **distributional** measures (**Loosemore**-Hanby 10.1x, root-mean-square deviation from quota 12.0x, **Gini** of representation 8.3x). It is much closer on the extremal ones: max-to-min ratio 1.36x, maximum people per seat 1.09x, and minimum people per seat 0.80x, meaning the least-represented state is slightly better off under the freeze. "Worse on every measure" is false and was published in a draft before being caught.
 
-One trap worth naming, because it was live in the calculator for an hour. **Exempting units by population is wrong.** The proviso speaks of *States*, so a union territory is outside the pool however large it is. Delhi had 16.8 million people in 2011, far above the six-million line, and is a union territory. A tool that exempts by population puts Delhi in the pool and silently produces a different model from every published number. There is now a test that asserts the split unit by unit rather than checking the arithmetic, because **the arithmetic was perfect and the answer was still wrong.**
+One trap worth naming, because it was live in the calculator for an hour. **Exempting units by population is wrong.** The proviso speaks of *States*, so a union territory is outside the pool however large it is. Delhi had 1.68 crore people in 2011, far above the 60-lakh line, and is a union territory. A tool that exempts by population puts Delhi in the pool and silently produces a different model from every published number. There is now a test that asserts the split unit by unit rather than checking the arithmetic, because **the arithmetic was perfect and the answer was still wrong.**
 
 ## The branch the Order does not cover
 
@@ -140,7 +140,7 @@ That last row deserves emphasis. **It is a negative result produced by a search 
 
 Every project should publish this and almost none do. These are claims this project made internally and then withdrew, in order of how badly they would have aged.
 
-**The Tamil Nadu counterfactual, wrong three times.** The original line was "Tamil Nadu was 18,113 people short of a 40th seat". That conflates a margin with a counterfactual. The first replacement, 96,397 people, was computed under Webster, which the project insists is not India's rule. The second, 110,001, was an artefact of the project's own invented overshoot step, which hands the seat straight back to Tamil Nadu. **There is no safe form of this number**, because the case that arises is the one the 1963 Order does not cover. What is publishable is the margin, 18,113, and the reading it depends on.
+**The Tamil Nadu counterfactual, wrong three times.** The original line was "Tamil Nadu was 18,113 people short of a 40th seat". That conflates a margin with a counterfactual. The first replacement, 96,397 people, was computed under Webster, which the project insists is not India's rule. The second, 1,10,001, was an artefact of the project's own invented overshoot step, which hands the seat straight back to Tamil Nadu. **There is no safe form of this number**, because the case that arises is the one the 1963 Order does not cover. What is publishable is the margin, 18,113, and the reading it depends on.
 
 **"848 seats".** Carried for several sessions as though it were legislative. It is a 2019 Carnegie projection. The 2026 Bill proposed 850, with 815 from the states and 35 from the union territories.
 
@@ -157,6 +157,10 @@ Every project should publish this and almost none do. These are claims this proj
 **A two-tier scope gate that should have had three.** The project gated its sweeps on short-versus-overshoot, having been told once already that it was reading the Order too generously. It was still too generous: the Order places one spare seat, and placing several is an extension. The Alabama count has now moved twice for scope reasons, from 50 to 26 to 11, each time because a reviewer looked and not because the author did.
 
 **"Worse on every standard measure."** The main piece said the frozen allocation was several times worse than a recomputed one on every standard measure of malapportionment. Three of six measures do not support it, and on one the frozen allocation is slightly better. Corrected before publication, but it was written and it survived a linter pass, because the linter checks numbers and this was an adjective.
+
+**The uniform rise counted on the wrong map.** The Tamil Nadu piece said 17 of 35 units land on a half seat under a uniform 50% rise, giving a House of 806 or 823. Those figures used the 2011 territorial map, on which Jammu & Kashmir and Ladakh were one unit and Andhra Pradesh was undivided. The November 2026 Bill multiplies today's map: 19 of 36 units, a House of 805 or 824. Tamil Nadu's 58 or 59 was unaffected. Corrected 2026-11-30.
+
+**"A uniform increase needs article 81(2) amended, and no draft exists."** The November 2026 Bill is the draft, and it does not amend 81(2). It extends the proviso to 81(3), so the equal-ratio rule keeps being measured against the 1971 census until 2051. That is my reading of the text. Corrected 2026-11-30.
 
 **Citing Carnegie 2019 without opening it.** The 848 attribution was taken from a think tank quoting a think tank. It turned out to be correct, but the check should have come first, and reading the paper produced two findings that the second-hand version could not have.
 
