@@ -214,6 +214,10 @@ It covers every row in the table except the uniform increase, which is not an al
   <span class="tool-cta__body">Set the House to 850 and watch Tamil Nadu go to 51. Set it back to 543 and watch it fall to 32. Switch the method to Webster and see how little changes.</span>
 </a>
 
+{{< callout title="The other half of delimitation" type="insight" >}}
+This piece is about how many seats Tamil Nadu gets. Where their boundaries run is a separate question, and it is the one the opposition's gerrymandering charge is about. [Pudukkottai lost its Lok Sabha seat in 2008](/posts/gerrymandering-tamil-nadu-lok-sabha-redraw/) shows how the state's 39 seats were redrawn last time, seat by seat.
+{{< /callout >}}
+
 {{< callout title="Where the numbers come from" type="method" >}}
 Populations are the 2011 census, Table A-2. Current seats are the 2008 Delimitation Order. Allocations use the rule the Delimitation Commission set out in 1963: divide by the average, round to the nearest whole number, and give any spare seat to the largest fraction below one half.
 
