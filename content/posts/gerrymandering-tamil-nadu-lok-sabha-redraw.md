@@ -3,6 +3,7 @@ title: "Pudukkottai lost its Lok Sabha seat in 2008. The next redraw has India t
 date: 2026-12-06T09:00:00
 lastmod: 2026-12-06T09:00:00
 draft: false
+featured: true
 description: "In 2008 Tamil Nadu kept 39 Lok Sabha seats but lost 13 seat names and split Pudukkottai four ways. What gerrymandering is, and what that redraw shows."
 summary: "In 2008 Tamil Nadu kept its 39 Lok Sabha seats, lost 13 seat names, and saw Pudukkottai split across four constituencies. A new Delimitation Bill will redraw every boundary again. What gerrymandering is, how the US practises it, and what the last redraw tells us."
 keywords: ["gerrymandering India", "delimitation 2026 gerrymandering", "Tamil Nadu Lok Sabha constituencies 2008", "Pudukkottai Lok Sabha constituency abolished", "delimitation 2008 Tamil Nadu", "Delimitation Bill November 2026", "what is gerrymandering", "Lok Sabha constituencies redrawn"]
